@@ -1,0 +1,227 @@
+{
+    "dialogues": [
+        {
+            "id": "day1_start",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michael", "portrait": "happy", "text": "Hey, you won't believe this!" },
+                { "portrait": "neutral", "text": "I met this amazing girl, Angelina!" },
+                { "portrait": "happy", "text": "She's amazing, funny, smart, beautiful—basically perfect!" },
+                { "text": "And I managed to get a date with her!" },
+                { "portrait": "neutral", "text": "I just need, well, flowers for the date..." },
+                { "portrait": "happy", "text": "Could you gather some for me, please? Thanks!" }
+            ]
+        },
+        {
+            "id": "day1_mid",
+            "type": "npc",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Michael", "text": "Do you have them already?" }]
+        },
+        {
+            "id": "day1_end",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michael", "portrait": "happy", "text": "Thanks, man!" },
+                { "text": "You're saving my life!" },
+                { "portrait": "neutral", "text": "Wish me luck, I'll let you know how it went!" }
+            ]
+        },
+
+        {
+            "id": "day2_start",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michael", "portrait": "happy", "text": "Hey man!" },
+                { "text": "It was so great, really! And you know what? We're together!" },
+                { "portrait": "neutral", "text": "Good old Michael is no longer single!" },
+                { "portrait": "happy", "text": "But don't worry bro, I'll still have time for some beers!" },
+                { "text": "But well, I'm getting ready for another date now!" },
+                { "text": "Could you get me some flowers? Thanks!" }
+            ]
+        },
+        {
+            "id": "day2_mid",
+            "type": "npc",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Michael", "text": "So how's it going?" }]
+        },
+        {
+            "id": "day2_end",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michael", "portrait": "happy", "text": "Thanks, man!" },
+                { "text": "I owe you a beer!" }
+            ]
+        },
+
+        {
+            "id": "day3_start",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michael", "portrait": "sad", "text": "Hm." },
+                { "text": "I don't know." },
+                { "text": "Something's been off lately." },
+                { "text": "Bring me flowers, please." },
+                { "text": "Maybe they'll cheer her up." }
+            ]
+        },
+        {
+            "id": "day3_mid",
+            "type": "npc",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Michael", "text": "Do you have them?" }]
+        },
+        {
+            "id": "day3_end",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michael", "portrait": "neutral", "text": "Thanks, man, I can always count on you." },
+                { "text": "See you." }
+            ]
+        },
+
+        {
+            "id": "day4_start",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michael", "portrait": "verysad", "text": "Hey..." },
+                { "text": "I need flowers for a fu-" },
+                { "text": "For Angelina." },
+                { "portrait": "sad", "text": "Thanks." }
+            ]
+        },
+        {
+            "id": "day4_mid",
+            "type": "npc",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Michael", "text": "Bring them to me." }]
+        },
+        {
+            "id": "day4_end",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [{ "speaker": "Michael", "portrait": "sad", "text": "Thanks." }]
+        },
+
+        {
+            "id": "day5_start",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michael", "portrait": "verysad", "text": "I d-d-d-d-d-d" },
+                { "text": "I don't know" },
+                { "portrait": "cry", "text": "No no no no no no no no no no no" },
+                { "text": "I don't understand" },
+                { "portrait": "faceless", "text": "." },
+                { "text": ".." },
+                { "text": "..." },
+                { "portrait": "glitched", "text": "Bring me #$%$!@" },
+                { "text": "#$%@! me flowers." }
+            ]
+        },
+        {
+            "id": "day5_mid",
+            "type": "npc",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Michael", "text": "@$##%@" }]
+        },
+        {
+            "id": "day5_end",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [{ "speaker": "Michael", "portrait": "faceless", "text": "THX" }]
+        },
+
+        {
+            "id": "day6_start",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michael", "portrait": "cry", "text": "No..." },
+                { "text": "No..." },
+                { "text": "I didn't do it." },
+                { "text": "Really..." },
+                { "portrait": "pentagram", "text": "IT'S NOT MY FAULT" },
+                { "text": "TRUST ME" }
+            ]
+        },
+        {
+            "id": "day6_mid",
+            "type": "npc",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Michael", "text": "..." }]
+        },
+        {
+            "id": "day6_end",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michael", "portrait": "pentagram", "text": "NO NO NO NO" },
+                { "text": "WHAT HAVE YOU DOOOOOOOONE" },
+                {
+                    "text": "NOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO"
+                },
+                { "portrait": "beheaded", "text": "..." }
+            ]
+        },
+
+        {
+            "id": "day7_cutscene",
+            "type": "cutscene",
+            "lines": [
+                { "speaker": "Michael", "fullscreenImage": "michgrave", "text": "Hi..." },
+                { "text": "I'm glad you're here" },
+                { "text": "Thanks for helping me." },
+                { "text": "In the end, you're the one who collected the flowers" },
+                { "text": "Not him." },
+                { "text": "Sigh." },
+                { "text": "It's always him." },
+                { "text": "It's always his fault." },
+                { "fullscreenImage": "grave", "text": "Angelina and I were at the cinema." },
+                { "text": "We had a great time." },
+                { "text": "Then we left and crossed the street." },
+                { "text": "A car came and ..." },
+                { "fullscreenImage": "michgrave", "text": "I won't forgive him." },
+                { "text": "I'll get him." },
+                { "fullscreenImage": "michmonstr", "text": "If not in this world, then in the next." },
+                { "fullscreenImage": "michmonstr2", "text": "At last, I'll create my perfect world." },
+                { "fullscreenImage": "michmonstr3", "text": "I hope we'll have a great time there." },
+                { "text": "Right..." }
+            ]
+        },
+
+        {
+            "id": "sign_1",
+            "type": "sign",
+            "showPortrait": false,
+            "showName": false,
+            "lines": [{ "speaker": "sign", "text": "Lorem ipsum" }]
+        }
+    ]
+}

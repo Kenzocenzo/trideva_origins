@@ -1,0 +1,227 @@
+{
+    "dialogues": [
+        {
+            "id": "day1_start",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michał", "portrait": "happy", "text": "Cześć, nie uwierzysz mi!" },
+                { "portrait": "neutral", "text": "Poznałem taką super laskę, Angelinę!" },
+                { "portrait": "happy", "text": "Jest niesamowita, zabawna, mądra, piękna, no ideał!" },
+                { "text": "Udało mi się z nią umówić!" },
+                { "portrait": "neutral", "text": "Potrzebuję tylko ten, kwiatków na randkę..." },
+                { "portrait": "happy", "text": "Nazbierałbyś mi proszę? Dzięki!" }
+            ]
+        },
+        {
+            "id": "day1_mid",
+            "type": "npc",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Michał", "text": "Masz je już?" }]
+        },
+        {
+            "id": "day1_end",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michał", "portrait": "happy", "text": "Dzięki stary!" },
+                { "text": "Ratujesz mi życie!" },
+                { "portrait": "neutral", "text": "Życz mi szczęścia, za tydzień zdam ci raport!" }
+            ]
+        },
+
+        {
+            "id": "day2_start",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michał", "portrait": "happy", "text": "Siema stary!" },
+                { "text": "Było tak super, naprawdę! I wiesz co? Jesteśmy razem!" },
+                { "portrait": "neutral", "text": "Stary dobry Michał już nie jest samotny!" },
+                { "portrait": "happy", "text": "Ale nie martw się brachu, dalej będę mieć czas na piwerko!" },
+                { "text": "Tylko no, teraz zbieram się na kolejną randkę!" },
+                { "text": "Ogarnąłbyś mi kwiaty? Dzięki!" }
+            ]
+        },
+        {
+            "id": "day2_mid",
+            "type": "npc",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Michał", "text": "I jak tam?" }]
+        },
+        {
+            "id": "day2_end",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michał", "portrait": "happy", "text": "Dzięki stary!" },
+                { "text": "Wiszę ci piwo!" }
+            ]
+        },
+
+        {
+            "id": "day3_start",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michał", "portrait": "sad", "text": "Hm." },
+                { "text": "Nie wiem." },
+                { "text": "Coś jest ostatnio nie tak." },
+                { "text": "Przynieś mi kwiaty, proszę." },
+                { "text": "Może poprawią jej humor." }
+            ]
+        },
+        {
+            "id": "day3_mid",
+            "type": "npc",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Michał", "text": "Masz je?" }]
+        },
+        {
+            "id": "day3_end",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michał", "portrait": "neutral", "text": "Dzięki stary, zawsze mogę na tobie polegać." },
+                { "text": "Widzimy się." }
+            ]
+        },
+
+        {
+            "id": "day4_start",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michał", "portrait": "verysad", "text": "Hej..." },
+                { "text": "Potrzebuję kwiatów na pog-" },
+                { "text": "Dla Angeliny." },
+                { "portrait": "sad", "text": "Dzięki." }
+            ]
+        },
+        {
+            "id": "day4_mid",
+            "type": "npc",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Michał", "text": "Przynieś mi je." }]
+        },
+        {
+            "id": "day4_end",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [{ "speaker": "Michał", "portrait": "sad", "text": "Dzięki." }]
+        },
+
+        {
+            "id": "day5_start",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michał", "portrait": "verysad", "text": "Ja n-n-n-n-n-n" },
+                { "text": "Nie wiem" },
+                { "portrait": "cry", "text": "Nie nie nie nie nie nie nie nie nie nie nie" },
+                { "text": "Nie rozumiem" },
+                { "portrait": "faceless", "text": "." },
+                { "text": ".." },
+                { "text": "..." },
+                { "portrait": "glitched", "text": "Przynieś mi #$%$!@" },
+                { "text": "#$%@! mi kwiaty." }
+            ]
+        },
+        {
+            "id": "day5_mid",
+            "type": "npc",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Michał", "text": "@$##%@" }]
+        },
+        {
+            "id": "day5_end",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [{ "speaker": "Michał", "portrait": "faceless", "text": "THX" }]
+        },
+
+        {
+            "id": "day6_start",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michał", "portrait": "cry", "text": "Nie..." },
+                { "text": "Nie..." },
+                { "text": "To nie ja to zrobiłem." },
+                { "text": "Naprawdę..." },
+                { "portrait": "pentagram", "text": "TO NIE MOJA WINA" },
+                { "text": "ZAUFAJ MI" }
+            ]
+        },
+        {
+            "id": "day6_mid",
+            "type": "npc",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Michał", "text": "..." }]
+        },
+        {
+            "id": "day6_end",
+            "type": "npc",
+            "showPortrait": true,
+            "showName": true,
+            "lines": [
+                { "speaker": "Michał", "portrait": "pentagram", "text": "NIE NIE NIE NIE" },
+                { "text": "CO TY ZROBIŁEEEEEEEEEEŚ" },
+                {
+                    "text": "NIEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE"
+                },
+                { "portrait": "beheaded", "text": "..." }
+            ]
+        },
+
+        {
+            "id": "day7_cutscene",
+            "type": "cutscene",
+            "lines": [
+                { "speaker": "Michał", "fullscreenImage": "michgrave", "text": "Cześć..." },
+                { "text": "Cieszę się, że tu jesteś" },
+                { "text": "Dziękuję, że mi pomagałeś." },
+                { "text": "W końcu to ty zbierałeś kwiaty" },
+                { "text": "A nie on." },
+                { "text": "Ech." },
+                { "text": "To zawsze jest on." },
+                { "text": "To zawsze jego wina." },
+                { "fullscreenImage": "grave", "text": "Byliśmy z Angeliną w kinie." },
+                { "text": "Świetnie się bawiliśmy." },
+                { "text": "Potem wyszliśmy, przechodziliśmy przez pasy." },
+                { "text": "Nadjechał samochód i ..." },
+                { "fullscreenImage": "michgrave", "text": "Nie wybaczę mu." },
+                { "text": "Dorwę go." },
+                { "fullscreenImage": "michmonstr", "text": "Jak nie w tym świecie to w następnym." },
+                { "fullscreenImage": "michmonstr2", "text": "Wreszcie stworzę swój perfekcyjny świat." },
+                { "fullscreenImage": "michmonstr3", "text": "Mam nadzieję, że będziemy się tam świetnie bawić." },
+                { "text": "Prawda..." }
+            ]
+        },
+
+        {
+            "id": "sign_1",
+            "type": "sign",
+            "showPortrait": false,
+            "showName": false,
+            "lines": [{ "speaker": "Tabliczka", "text": "Lorem ipsum" }]
+        }
+    ]
+}

@@ -46,6 +46,7 @@ public class GameManager : MonoBehaviour
             fiveFlowersTriggered = true;
 
             onFiveFlowers?.Invoke();
+            
         }
     }
 
