@@ -15,7 +15,6 @@ public class GameManager : MonoBehaviour
     [Header("Events")]
     public UnityEvent onFiveFlowers;
 
-    private bool fiveFlowersTriggered = false;
 
     private void Awake()
     {
@@ -41,9 +40,10 @@ public class GameManager : MonoBehaviour
 
         UpdateUI();
 
-        if (flowerCount >= 5 && !fiveFlowersTriggered)
+        if (flowerCount >= 5)
         {
-            fiveFlowersTriggered = true;
+   
+            
 
             onFiveFlowers?.Invoke();
             

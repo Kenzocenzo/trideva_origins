@@ -35,7 +35,10 @@ public class PlayerMovement : MonoBehaviour
 
         animator.SetBool("IsMoving", movement != Vector2.zero);
     }
-
+    public void teleport()
+    {
+        rb.position += new Vector2(0f, -34f);
+    }
     void FixedUpdate()
     {
         rb.linearVelocity = movement * speed;

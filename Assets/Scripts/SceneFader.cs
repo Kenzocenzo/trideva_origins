@@ -11,7 +11,14 @@ public class SceneFader : MonoBehaviour
 
     private void Awake()
     {
+        if (Instance != null)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
         Instance = this;
+        DontDestroyOnLoad(gameObject);
     }
 
     private void Start()
@@ -32,7 +39,6 @@ public class SceneFader : MonoBehaviour
         // LOAD SCENE
         SceneManager.LoadScene(sceneName);
 
-        // WA¯NE: czekamy 1 frame (scene load)
         yield return null;
 
         // FADE BACK

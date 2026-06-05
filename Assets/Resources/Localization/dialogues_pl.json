@@ -120,7 +120,7 @@
             "type": "npc",
             "showPortrait": true,
             "showName": true,
-            "lines": [{ "speaker": "Michał", "portrait": "sad", "text": "Dzięki." }]
+            "lines": [{ "speaker": "Michał", "portrait": "faceless", "text": "Dzięki." }]
         },
 
         {
@@ -220,8 +220,8 @@
             "id": "sign_1",
             "type": "sign",
             "showPortrait": false,
-            "showName": false,
-            "lines": [{ "speaker": "Tabliczka", "text": "Lorem ipsum" }]
+            "showName": true,
+            "lines": [{ "speaker": "Tabliczka", "text": "To nie tylko jego świat :))" }]
         }
     ]
 }
