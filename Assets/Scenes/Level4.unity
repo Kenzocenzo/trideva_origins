@@ -4879,7 +4879,7 @@ Tilemap:
   m_GameObject: {fileID: 1459324434}
   m_Enabled: 1
   m_Tiles:
-  - first: {x: -9, y: -4, z: 0}
+  - first: {x: -6, y: -4, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 0
@@ -4889,7 +4889,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: -9, y: -3, z: 0}
+  - first: {x: -6, y: -3, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 0
@@ -4899,7 +4899,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: -9, y: -2, z: 0}
+  - first: {x: -6, y: -2, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 0
@@ -4909,7 +4909,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: -9, y: -1, z: 0}
+  - first: {x: -6, y: -1, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 0
@@ -40842,11 +40842,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 33ba838513359da4583a9752123466b5, type: 3}
---- !u!225 &2069278206 stripped
-CanvasGroup:
-  m_CorrespondingSourceObject: {fileID: 5743626927044339347, guid: 17172b9953232ec43aa173e54b236813, type: 3}
-  m_PrefabInstance: {fileID: 2350307023364189204}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &2069278207 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1596649640088394538, guid: 17172b9953232ec43aa173e54b236813, type: 3}
@@ -40962,6 +40957,11 @@ PrefabInstance:
 --- !u!225 &2350307023364189205 stripped
 CanvasGroup:
   m_CorrespondingSourceObject: {fileID: 384946545436015273, guid: 17172b9953232ec43aa173e54b236813, type: 3}
+  m_PrefabInstance: {fileID: 2350307023364189204}
+  m_PrefabAsset: {fileID: 0}
+--- !u!225 &2350307023364189206 stripped
+CanvasGroup:
+  m_CorrespondingSourceObject: {fileID: 1038408773594005658, guid: 17172b9953232ec43aa173e54b236813, type: 3}
   m_PrefabInstance: {fileID: 2350307023364189204}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2800557163792702903
@@ -41269,7 +41269,7 @@ PrefabInstance:
     - target: {fileID: 6699996776221825661, guid: bb550f3e4b3f92f419a737b67e46b885, type: 3}
       propertyPath: fullscreenGroup
       value: 
-      objectReference: {fileID: 2069278206}
+      objectReference: {fileID: 2350307023364189206}
     - target: {fileID: 6699996776221825661, guid: bb550f3e4b3f92f419a737b67e46b885, type: 3}
       propertyPath: fullscreenImage
       value: 

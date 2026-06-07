@@ -103,7 +103,7 @@
             "showName": true,
             "lines": [
                 { "speaker": "Michał", "portrait": "verysad", "text": "Hej..." },
-                { "text": "Potrzebuję kwiatów na pog-" },
+                { "text": "Potrzebuję kwiatów na po-" },
                 { "text": "Dla Angeliny." },
                 { "portrait": "sad", "text": "Dzięki." }
             ]
@@ -203,7 +203,12 @@
                 { "text": "Ech." },
                 { "text": "To zawsze jest on." },
                 { "text": "To zawsze jego wina." },
-                { "fullscreenImage": "grave", "text": "Byliśmy z Angeliną w kinie." },
+                { "text": "Uch..." },
+                { "text": "Nie winię cię, że zrobiłeś co chciał." },
+                { "text": "Jesteś tylko graczem." },
+                { "text": "A to on pociąga za sznurki." },
+                { "fullscreenImage": "grave", "text": "Tak jak wtedy..." },
+                { "text": "Byliśmy z Angeliną w kinie." },
                 { "text": "Świetnie się bawiliśmy." },
                 { "text": "Potem wyszliśmy, przechodziliśmy przez pasy." },
                 { "text": "Nadjechał samochód i ..." },
@@ -222,6 +227,23 @@
             "showPortrait": false,
             "showName": true,
             "lines": [{ "speaker": "Tabliczka", "text": "To nie tylko jego świat :))" }]
+        },
+
+        {
+            "id": "sign_2",
+            "type": "sign",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Tabliczka", "text": "Wiesz gdzie je porozkładać :))" }]
+        },
+        {
+            "id": "day6_cutscene",
+            "type": "cutscene",
+            "lines": [
+                { "speaker": "$!#@", "fullscreenImage": "icon", "text": "Dzięki za pomoc :))" },
+                { "text": "Zajmę się resztą :))" },
+                { "text": "Masz jeszcze chwilę czasu, miłej zabawy! :))" }
+            ]
         }
     ]
 }

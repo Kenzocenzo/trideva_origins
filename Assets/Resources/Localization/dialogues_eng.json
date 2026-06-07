@@ -194,22 +194,28 @@
         {
             "id": "day7_cutscene",
             "type": "cutscene",
+            "showPortrait": false,
             "lines": [
                 { "speaker": "Michael", "fullscreenImage": "michgrave", "text": "Hi..." },
                 { "text": "I'm glad you're here" },
                 { "text": "Thanks for helping me." },
-                { "text": "In the end, you're the one who collected the flowers" },
+                { "text": "After all, you're the one who collected the flowers" },
                 { "text": "Not him." },
                 { "text": "Sigh." },
                 { "text": "It's always him." },
                 { "text": "It's always his fault." },
-                { "fullscreenImage": "grave", "text": "Angelina and I were at the cinema." },
+                { "text": "Ugh..." },
+                { "text": "I don't blame you for doing what he wanted." },
+                { "text": "You're just a player." },
+                { "text": "And he's the one pulling the strings." },
+                { "fullscreenImage": "grave", "text": "Just like back then..." },
+                { "text": "Angelina and I were at the cinema." },
                 { "text": "We had a great time." },
-                { "text": "Then we left and crossed the street." },
+                { "text": "Then we left and were crossing the street." },
                 { "text": "A car came and ..." },
                 { "fullscreenImage": "michgrave", "text": "I won't forgive him." },
                 { "text": "I'll get him." },
-                { "fullscreenImage": "michmonstr", "text": "If not in this world, then in the next." },
+                { "fullscreenImage": "michmonstr", "text": "If not in this world, then in the next one." },
                 { "fullscreenImage": "michmonstr2", "text": "At last, I'll create my perfect world." },
                 { "fullscreenImage": "michmonstr3", "text": "I hope we'll have a great time there." },
                 { "text": "Right..." }
@@ -221,7 +227,26 @@
             "type": "sign",
             "showPortrait": false,
             "showName": true,
-            "lines": [{ "speaker": "sign", "text": "It's not just his world :)" }]
+            "lines": [{ "speaker": "Sign", "text": "It's not just his world :)" }]
+        },
+
+        {
+            "id": "sign_2",
+            "type": "sign",
+            "showPortrait": false,
+            "showName": true,
+            "lines": [{ "speaker": "Sign", "text": "You know where to put them :))" }]
+        },
+
+        {
+            "id": "day6_cutscene",
+            "type": "cutscene",
+            "showPortrait": false,
+            "lines": [
+                { "speaker": "$!#@", "fullscreenImage": "icon", "text": "Thanks for your help :))" },
+                { "text": "I'll take care of the rest :))" },
+                { "text": "You've still got a little time left, have fun! :))" }
+            ]
         }
     ]
 }

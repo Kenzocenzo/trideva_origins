@@ -12691,11 +12691,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5234333545497299640, guid: 17172b9953232ec43aa173e54b236813, type: 3}
   m_PrefabInstance: {fileID: 2350307023364189204}
   m_PrefabAsset: {fileID: 0}
---- !u!225 &2069278206 stripped
-CanvasGroup:
-  m_CorrespondingSourceObject: {fileID: 5743626927044339347, guid: 17172b9953232ec43aa173e54b236813, type: 3}
-  m_PrefabInstance: {fileID: 2350307023364189204}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &2069278207 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1596649640088394538, guid: 17172b9953232ec43aa173e54b236813, type: 3}
@@ -12877,6 +12872,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 17172b9953232ec43aa173e54b236813, type: 3}
+--- !u!225 &2350307023364189205 stripped
+CanvasGroup:
+  m_CorrespondingSourceObject: {fileID: 1038408773594005658, guid: 17172b9953232ec43aa173e54b236813, type: 3}
+  m_PrefabInstance: {fileID: 2350307023364189204}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2800557163792702903
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13094,7 +13094,7 @@ PrefabInstance:
     - target: {fileID: 6699996776221825661, guid: bb550f3e4b3f92f419a737b67e46b885, type: 3}
       propertyPath: fullscreenGroup
       value: 
-      objectReference: {fileID: 2069278206}
+      objectReference: {fileID: 2350307023364189205}
     - target: {fileID: 6699996776221825661, guid: bb550f3e4b3f92f419a737b67e46b885, type: 3}
       propertyPath: fullscreenImage
       value: 

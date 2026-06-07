@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 public class SceneFader : MonoBehaviour
 {
     public static SceneFader Instance;
-
+    public bool isFade = true;
     public CanvasGroup fadeGroup;
     public float fadeSpeed = 1f;
 
@@ -33,16 +33,16 @@ public class SceneFader : MonoBehaviour
 
     IEnumerator FadeOutIn(string sceneName)
     {
-        // FADE TO BLACK
+       if(isFade)
         yield return StartCoroutine(Fade(1f));
 
-        // LOAD SCENE
+       
         SceneManager.LoadScene(sceneName);
 
         yield return null;
-
-        // FADE BACK
-        yield return StartCoroutine(Fade(0f));
+        if (isFade)
+           
+           yield return StartCoroutine(Fade(0f));
     }
 
     IEnumerator Fade(float target)

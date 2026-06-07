@@ -1,10 +1,12 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class SignDialoguer : MonoBehaviour
 {
     bool playerIn;
     public GameObject orb;
     public string id;
+    public UnityEvent doSmth;
     void Start()
     {
         orb.SetActive(false);
@@ -23,6 +25,7 @@ public class SignDialoguer : MonoBehaviour
             var d = DialogueDatabase.Instance.Get(id);
 
             DialogueManager.Instance.StartDialogue(d);
+            doSmth?.Invoke();
         }
     }
     private void OnTriggerEnter2D(Collider2D c)
