@@ -140,7 +140,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5255642637105291780, guid: 9fec5e402d5e7154e9d603e05980a47d, type: 3}
   m_PrefabInstance: {fileID: 5833063606698508726}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 1366329265}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a5ee285278aa30945ad75d4b6e55a734, type: 3}
@@ -1429,6 +1429,11 @@ RectTransform:
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1318847634669901911, guid: d45c2696bb57946439d9aa1fd5907543, type: 3}
   m_PrefabInstance: {fileID: 1739656075}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1366329265 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9094867719353649768, guid: 9fec5e402d5e7154e9d603e05980a47d, type: 3}
+  m_PrefabInstance: {fileID: 5833063606698508726}
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &1373687034 stripped
 MonoBehaviour:
@@ -13072,9 +13077,17 @@ PrefabInstance:
       value: Systems
       objectReference: {fileID: 0}
     - target: {fileID: 6699996776221825661, guid: bb550f3e4b3f92f419a737b67e46b885, type: 3}
+      propertyPath: mich
+      value: 
+      objectReference: {fileID: 1366329265}
+    - target: {fileID: 6699996776221825661, guid: bb550f3e4b3f92f419a737b67e46b885, type: 3}
       propertyPath: panel
       value: 
       objectReference: {fileID: 1824883681}
+    - target: {fileID: 6699996776221825661, guid: bb550f3e4b3f92f419a737b67e46b885, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1366329265}
     - target: {fileID: 6699996776221825661, guid: bb550f3e4b3f92f419a737b67e46b885, type: 3}
       propertyPath: nameText
       value: 

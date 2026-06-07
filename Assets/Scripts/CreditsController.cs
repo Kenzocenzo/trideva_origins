@@ -49,15 +49,10 @@ public class CreditsController : MonoBehaviour
         if (credits.anchoredPosition.y > canvasRect.rect.height + endOffset)
         {
             finished = true;
-            StartCoroutine(SwitchScene());
+            Application.Quit();
         }
     }
 
-    IEnumerator SwitchScene()
-    {
-        yield return new WaitForSeconds(1.5f);
-        SceneManager.LoadScene(nextSceneName);
-    }
 
     string FormatName(string name)
     {

@@ -15,6 +15,12 @@ public class PlayerMovement : MonoBehaviour
         animator = GetComponent<Animator>();
     }
 
+    public void stopMovement()
+    {
+        movement = Vector2.zero;
+        rb.linearVelocity = Vector2.zero;
+        animator.SetBool("IsMoving", false);
+    }
     void Update()
     {
         movement.x = Input.GetAxisRaw("Horizontal");

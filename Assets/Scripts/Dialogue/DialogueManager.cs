@@ -9,7 +9,7 @@ public class DialogueManager : MonoBehaviour
     public static bool IsDialogueActive;
     public string pendingScene;
     public static DialogueManager Instance;
-
+    public GameObject player;
     [Header("UI")]
     public GameObject panel;
 
@@ -219,5 +219,6 @@ public class DialogueManager : MonoBehaviour
     void LockPlayer(bool state)
     {
         playerMovement.enabled = !state;
+        player.GetComponent<PlayerMovement>().stopMovement();
     }
 }

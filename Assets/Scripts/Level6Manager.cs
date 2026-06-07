@@ -25,7 +25,7 @@ public class Level6Manager : MonoBehaviour
 
     public void activateRitual()
     {
-        shadow.SetActive(false);
+       
         pentagram.SetActive(true);
         sign1.SetActive(true);
     }
@@ -37,6 +37,7 @@ public class Level6Manager : MonoBehaviour
 
     public void activateSign1()
     {
+        shadow.SetActive(false);
         ritualQuest();
     }
     public void activateSign2()
